@@ -18,3 +18,5 @@ The model contains information about the current state of the game. This include
 1. go to C:\Programs (x86)\Steam\steamapps\common\RiseOfIndustry\Mods\ (if Steam is installed elsewhere: [Steam path]\steamapps\common\RiseOfIndustry\Mods\.
 2. if there is no folder named "Mods", create the "Mods" folder in ...\common\RiseOfIndustry\.
 3. put the unzipped folder 'ROIData' in the mods folder (in ROIData there is a folder called 'code' which contains the .dll for the mod).
+
+See [https://github.com/rockymine/RoIModAndSaves](https://github.com/rockymine/RoIModAndSaves) to download the Mod used in the course of 2020 and [https://github.com/joscha999/ROIData](https://github.com/joscha999/ROIData) for the source code, in particular [this commit](https://github.com/joscha999/ROIData/tree/73eb01b4fe26b2e05add748b3dc67a1bf6969293/ROIData).
